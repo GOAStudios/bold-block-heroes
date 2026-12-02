@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bold Block Heroes | Giant Brick-Style Collectibles</title>
+<meta name="description" content="Giant brick-style display figures, custom pieces and desk organizers from Austin, Texas.">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div class="banner" id="banner" hidden><span></span><button type="button" aria-label="Close banner">×</button></div>
+<header class="top">
+  <div class="wrap bar">
+    <a class="logo" href="#"><span data-name>Bold Block Heroes</span></a>
+    <nav><a href="#shop">Shop</a><a href="#custom">Custom</a><a href="#faq">FAQ</a></nav>
+  </div>
+</header>
+
+<main>
+<section class="hero">
+  <div class="wrap hero-grid">
+    <div>
+      <p class="bubble">Big on the shelf!</p>
+      <h1>Giant Brick-Style Collectibles</h1>
+      <p class="lead">16 and 17 inch display figures, custom pieces and desk gifts, from <span data-location>Austin, Texas</span>.</p>
+      <a class="btn light" href="#shop">Shop the collection</a>
+      <a class="btn outline" href="#custom">Request a custom</a>
+    </div>
+    <div class="photo hero-photo"><img src="images/hero.jpg" alt="Featured figure"><span>Photo coming soon</span></div>
+  </div>
+</section>
+
+<section class="trust">
+  <div class="wrap trust-grid">
+    <div><strong>★ <span data-rating>5.0</span></strong><span data-reviews></span></div>
+    <div><strong>Free shipping</strong><span>on our Etsy listings</span></div>
+    <div><strong>Fast dispatch</strong><span>in-stock items ship same day</span></div>
+  </div>
+</section>
+
+<section id="featured" class="wrap section">
+  <h2>Featured</h2>
+  <div class="grid" id="featured-grid"></div>
+</section>
+
+<section id="shop" class="wrap section">
+  <h2>The Collection</h2>
+  <div class="tools">
+    <label>Search <input type="search" id="search" placeholder="Search the collection"></label>
+    <label>Sort <select id="sort"><option value="">Shop order</option><option value="low">Price: low to high</option><option value="high">Price: high to low</option><option value="name">Name: A to Z</option></select></label>
+  </div>
+  <div class="filters" id="filters" role="group" aria-label="Filter products"></div>
+  <div class="grid" id="grid"></div>
+  <p id="none" hidden></p>
+  <noscript><p>Please visit our Etsy shop to see the collection.</p></noscript>
+</section>
+
+<section class="wrap section" aria-labelledby="size-h">
+  <h2 id="size-h">How big is big?</h2>
+  <p>Drawn to the same scale.</p>
+  <div class="sizes">
+    <figure><div class="bar-can" style="height:48px"></div><figcaption>Soda can<br>about 4.8"</figcaption></figure>
+    <figure><div class="bar-ruler" style="height:120px"></div><figcaption>Ruler<br>12"</figcaption></figure>
+    <figure><div class="bar-fig" style="height:160px"></div><figcaption>Figure<br>16"</figcaption></figure>
+    <figure><div class="bar-fig" style="height:170px"></div><figcaption>Figure<br>17"</figcaption></figure>
+  </div>
+</section>
+
+<section id="gallery" class="wrap section">
+  <h2>On your shelves</h2>
+  <div class="grid" id="gallery-grid"></div>
+  <p id="gallery-empty">Customer photos are coming soon. Got one to share? Send it to us.</p>
+</section>
+
+<section id="custom" class="band">
+  <div class="wrap section">
+    <h2>Want something custom?</h2>
+    <p>Tell us the character or idea, the size you have in mind and when you need it. We will reply with what we can do and a price.</p>
+    <a class="btn light" id="contact" href="#">Send a request</a>
+  </div>
+</section>
+
+<section id="faq" class="wrap section">
+  <h2>Questions</h2>
+  <details><summary>How big are the figures?</summary><p>Most are about 16 or 17 inches tall. Each item lists its size.</p></details>
+  <details><summary>Are they toys?</summary><p>They are made as display collectibles, not as children's toys.</p></details>
+  <details><summary>How do I order?</summary><p>Choose an item and select "Buy on Etsy". Checkout happens securely on Etsy.</p></details>
+  <details><summary>What about returns?</summary><p>See the item's Etsy listing for return and exchange details.</p></details>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <p><strong data-name>Bold Block Heroes</strong> · <span data-location>Austin, Texas</span> · <a data-etsy href="#">Etsy shop</a></p>
+    <p><a href="shipping.html">Shipping</a> · <a href="returns.html">Returns</a> · <a href="privacy.html">Privacy</a></p>
+    <p class="fine">Independent fan-made items. Not affiliated with, sponsored by or endorsed by any film studio, publisher, game maker, sports league or toy company. Character and team names belong to their owners.</p>
+  </div>
+</footer>
+<dialog id="detail" aria-labelledby="d-name">
+  <button type="button" class="close" aria-label="Close">×</button>
+  <div class="d-grid">
+    <div>
+      <button type="button" class="photo zoom" aria-label="Zoom photo"><img alt=""><span>Photo coming soon</span></button>
+      <div class="thumbs"></div>
+    </div>
+    <div>
+      <h2 id="d-name"></h2><p id="d-detail"></p><p class="price" id="d-price"></p>
+      <a class="btn" id="d-buy" target="_blank" rel="noopener">Buy on Etsy</a>
+      <button type="button" class="btn alt" id="d-share">Share</button>
+      <p id="d-status" role="status"></p>
+    </div>
+  </div>
+</dialog>
+<script src="config.js"></script>
+<script src="products.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

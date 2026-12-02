@@ -1,0 +1,24 @@
+Save each photo in this folder with exactly this name (square JPG, about 1000px):
+
+rapunzel.jpg
+red-kai-ninja.jpg
+mysterio.jpg
+spider-man-black-symbiote.jpg
+peter-parker-spider-man.jpg
+santa-claus.jpg
+wind-waker-link.jpg
+chuuya-nakahara.jpg
+scarlet-spider-man.jpg
+spider-man.jpg
+venom.jpg
+spider-man-miles-morales.jpg
+captain-america.jpg
+iron-man.jpg
+nightcrawler-with-tail.jpg
+cyclops.jpg
+gambit-with-staff.jpg
+darth-vader.jpg
+deadpool.jpg
+chicago-bears-hoodie-pen-holder.jpg
+spider-man-inspired-pen-holder.jpg
+hero.jpg  (big photo at the top of the page)
